@@ -172,7 +172,7 @@ more answers: [frequently asked questions](docs/faq.md).
 
 ## part II: technical investigation
 
-[executive summary](#executive-summary) · [method](#investigation-methodology) · [chain](#tls-certificate-chain-analysis) · [experiment](#controlled-experiment) · [CommCenter](#commcenter-evidence) · [IMS and RCS](#ims-and-rcs-registration) · [call](#call-verification) · [tools](#diagnostic-tools) · [correction](#recommended-server-side-correction) · [limitations](#research-limitations) · [disclosure](#disclosure-status) · [index](#complete-repository-index)
+[executive summary](#executive-summary) · [method](#investigation-methodology) · [chain](#tls-certificate-chain-analysis) · [experiment](#controlled-experiment) · [CommCenter](#commcenter-evidence) · [IMS and RCS](#ims-and-rcs-registration) · [call](#call-verification) · [tools](#diagnostic-tools) · [correction](#recommended-server-side-correction) · [limitations](#research-limitations) · [disclosure](#disclosure-status) · [credit](#research-credit) · [index](#complete-repository-index)
 
 ### executive summary
 
@@ -277,6 +277,10 @@ we suggest configuring each TLS endpoint of the service to send its current leaf
 
 this research describes an observed TLS certificate chain misconfiguration affecting Wi-Fi Calling activation. it is not a report of a security vulnerability. a [report for the operator](docs/vendor-report.md) is prepared to support a technical correction. this repository records no reply, confirmation or correction.
 
+### research credit
+
+this issue was independently investigated and documented by [mothvarya](https://github.com/mothvarya). if this research helps resolve it, a mention of the original work in any related public notice would be appreciated.
+
 ### complete repository index
 
 | document | subject |
@@ -291,7 +295,7 @@ this research describes an observed TLS certificate chain misconfiguration affec
 | [evidence guide](evidence/README.md) | sources and masking |
 | [every file](docs/repository-index.md) | full index |
 
-Original code, text and artwork are under the [MIT License](LICENSE). The DigiCert certificate, screenshots of iOS and Fizz pages, iOS log messages and trademarks belong to their owners. Questions about safety or personal data: [SECURITY.md](SECURITY.md).
+Original code is under the [MIT License](LICENSE). Original text and drawings, copyright 2026 mothvarya, are under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): you may share and adapt them if you credit mothvarya, link to the license and indicate changes. The DigiCert certificate, screenshots of iOS and Fizz pages, iOS log messages and trademarks belong to their owners. Questions about safety or personal data: [SECURITY.md](SECURITY.md).
 
 <div align="center">
 

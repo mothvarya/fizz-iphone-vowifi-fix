@@ -12,7 +12,7 @@ every file in this repository and its purpose.
 | [README.fr.md](../README.fr.md) | user guide and technical investigation, in French |
 | [llms.txt](../llms.txt) | compact index for AI tools |
 | [SECURITY.md](../SECURITY.md) | safe use of certificates and logs, and how to report personal data |
-| [LICENSE](../LICENSE) | MIT License for original work |
+| [LICENSE](../LICENSE) | MIT License for original code; text and drawings are under CC BY 4.0 |
 | [.gitignore](../.gitignore) | keeps raw captures and local build files out of the repository |
 
 ## documents in English

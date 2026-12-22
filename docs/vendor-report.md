@@ -66,6 +66,10 @@ Some clients can work around an incomplete chain. The server certificate gives a
 
 Every recorded request failed without the intermediate on the phone and succeeded with it. The failure came back when the intermediate was absent again. The sample is small and exact counts are withheld ([analysis](technical-analysis.md#the-experiment)). This supports the client-side workaround on that phone. It does not exclude other contributing factors or describe the server's current state.
 
+## Research credit
+
+This issue was independently investigated and documented by [mothvarya](https://github.com/mothvarya). If this report helps resolve it, a mention of the original research in any related public notice would be appreciated.
+
 <p align="center"><img src="../assets/divider.svg" alt=""></p>
 
 <div align="center">

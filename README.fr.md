@@ -174,7 +174,7 @@ autres réponses : [foire aux questions](docs/fr/faq.md).
 
 ## partie II : enquête technique
 
-[sommaire](#sommaire) · [méthode](#méthode-denquête) · [chaîne](#analyse-de-la-chaîne-de-certificats-tls) · [expérience](#expérience-contrôlée) · [CommCenter](#preuves-commcenter) · [IMS et RCS](#enregistrement-ims-et-rcs) · [appel](#vérification-dun-appel) · [outils](#outils-de-diagnostic) · [correction](#correction-recommandée-du-côté-du-serveur) · [limites](#limites-de-la-recherche) · [divulgation](#état-de-la-divulgation) · [index](#index-complet-du-dépôt)
+[sommaire](#sommaire) · [méthode](#méthode-denquête) · [chaîne](#analyse-de-la-chaîne-de-certificats-tls) · [expérience](#expérience-contrôlée) · [CommCenter](#preuves-commcenter) · [IMS et RCS](#enregistrement-ims-et-rcs) · [appel](#vérification-dun-appel) · [outils](#outils-de-diagnostic) · [correction](#correction-recommandée-du-côté-du-serveur) · [limites](#limites-de-la-recherche) · [divulgation](#état-de-la-divulgation) · [attribution](#attribution) · [index](#index-complet-du-dépôt)
 
 ### sommaire
 
@@ -279,6 +279,10 @@ nous suggérons de configurer chaque point de terminaison TLS du service pour qu
 
 cette recherche décrit une configuration incomplète de la chaîne de certificats TLS, observée lors de nos tests, qui nuit à l’activation des appels Wi-Fi. il ne s’agit pas du signalement d’une faille de sécurité. un [rapport destiné au fournisseur](docs/fr/vendor-report.md) est prêt afin de faciliter une correction technique. ce dépôt ne consigne aucune réponse, confirmation ou correction.
 
+### attribution
+
+ce problème a été étudié et documenté de façon indépendante par [mothvarya](https://github.com/mothvarya). si cette recherche aide à le corriger, une mention du travail d’origine dans toute communication publique à ce sujet serait appréciée.
+
 ### index complet du dépôt
 
 | document | sujet |
@@ -293,7 +297,7 @@ cette recherche décrit une configuration incomplète de la chaîne de certifica
 | [guide des preuves](evidence/README.fr.md) | sources et masquage |
 | [tous les fichiers](docs/fr/repository-index.md) | index complet |
 
-Le code, les textes et les illustrations d’origine sont offerts sous [licence MIT](LICENSE). Le certificat DigiCert, les captures des pages d’iOS et de Fizz, les messages des journaux d’iOS et les marques de commerce appartiennent à leurs propriétaires. Questions de sécurité ou de renseignements personnels : [SECURITY.md](SECURITY.md).
+Le code d’origine est offert sous [licence MIT](LICENSE). Les textes et les illustrations d’origine, © 2026 mothvarya, sont offerts sous licence [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) : vous pouvez les partager et les adapter à condition de citer mothvarya, de fournir un lien vers la licence et d’indiquer les modifications. Le certificat DigiCert, les captures des pages d’iOS et de Fizz, les messages des journaux d’iOS et les marques de commerce appartiennent à leurs propriétaires. Questions de sécurité ou de renseignements personnels : [SECURITY.md](SECURITY.md).
 
 <div align="center">
 

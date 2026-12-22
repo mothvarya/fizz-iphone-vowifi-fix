@@ -12,7 +12,7 @@ tous les fichiers du dépôt et leur utilité.
 | [README.fr.md](../../README.fr.md) | guide et enquête technique, en français |
 | [llms.txt](../../llms.txt) | index compact pour les outils d’IA |
 | [SECURITY.md](../../SECURITY.md) | utilisation prudente des certificats et des journaux, et signalement de renseignements personnels |
-| [LICENSE](../../LICENSE) | licence MIT pour le contenu d’origine |
+| [LICENSE](../../LICENSE) | licence MIT pour le code d’origine; textes et illustrations sous CC BY 4.0 |
 | [.gitignore](../../.gitignore) | garde les journaux bruts et les fichiers de compilation locaux hors du dépôt |
 
 ## documents en anglais

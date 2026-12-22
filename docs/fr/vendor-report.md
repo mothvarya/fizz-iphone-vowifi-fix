@@ -66,6 +66,10 @@ Certains clients peuvent compenser une chaîne incomplète. Le certificat du ser
 
 Toutes les requêtes consignées ont échoué sans le certificat intermédiaire sur le téléphone et réussi avec lui. L’échec est revenu lorsqu’il était de nouveau absent. L’échantillon est petit et les nombres exacts ne sont pas publiés ([analyse](technical-analysis.md#lexpérience)). Ces résultats appuient la solution de contournement temporaire côté client sur ce téléphone. Ils n’excluent pas d’autres facteurs et ne décrivent pas l’état actuel du serveur.
 
+## Attribution
+
+Ce problème a été étudié et documenté de façon indépendante par [mothvarya](https://github.com/mothvarya). Si ce rapport aide à le corriger, une mention de la recherche d’origine dans toute communication publique à ce sujet serait appréciée.
+
 <p align="center"><img src="../../assets/divider.svg" alt=""></p>
 
 <div align="center">
