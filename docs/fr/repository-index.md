@@ -85,6 +85,7 @@ tous les fichiers du dépôt et leur utilité.
 | [assets/site.css](../../assets/site.css) | styles clairs et sombres |
 | [sitemap.xml](../../sitemap.xml) | liste des pages avec leurs versions linguistiques |
 | [robots.txt](../../robots.txt) | indique le plan du site aux robots |
+| [google1e8c7f6d319b09e3.html](../../google1e8c7f6d319b09e3.html) | fichier de validation du site pour Google Search Console |
 
 ## illustrations
 

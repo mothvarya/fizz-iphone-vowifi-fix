@@ -85,6 +85,7 @@ every file in this repository and its purpose.
 | [assets/site.css](../assets/site.css) | styles, light and dark |
 | [sitemap.xml](../sitemap.xml) | page list with language alternates |
 | [robots.txt](../robots.txt) | points crawlers to the sitemap |
+| [google1e8c7f6d319b09e3.html](../google1e8c7f6d319b09e3.html) | site ownership file for Google Search Console |
 
 ## artwork
 
