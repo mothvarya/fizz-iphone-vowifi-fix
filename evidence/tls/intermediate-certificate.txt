@@ -1,0 +1,10 @@
+subject=C=US, O=DigiCert Inc, CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1
+issuer=C=US, O=DigiCert Inc, OU=www.digicert.com, CN=DigiCert Global Root G2
+serial=0CF5BD062B5602F47AB8502C23CCF066
+notBefore=Mar 30 00:00:00 2021 GMT
+notAfter=Mar 29 23:59:59 2031 GMT
+X509v3 Basic Constraints: critical
+    CA:TRUE, pathlen:0
+X509v3 Key Usage: critical
+    Digital Signature, Certificate Sign, CRL Sign
+sha256 Fingerprint=C8:02:5F:9F:C6:5F:DF:C9:5B:3C:A8:CC:78:67:B9:A5:87:B5:27:79:73:95:79:17:46:3F:C8:13:D0:B6:25:A9

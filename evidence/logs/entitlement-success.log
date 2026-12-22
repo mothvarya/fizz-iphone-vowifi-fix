@@ -1,0 +1,8 @@
+# De-identified and shortened excerpt. Times, process numbers and connection numbers were removed.
+# Selected lines, not a complete or continuous record. See docs/privacy.md.
+
+# With the intermediate installed.
+CommCenter(CFNetwork): Connection <n>: TLS Trust result 0
+CommCenter: <context> Response Status: '<private>', Result: 1 (<private>), Status: '200' (<private>), ErrorCode: '0' (<private>)
+CommCenter: <context> getEntitlement, Posting result Complete: STATUS_SUCCESS
+CommCenter: <context> VoWiFi Entitlement:Allowed

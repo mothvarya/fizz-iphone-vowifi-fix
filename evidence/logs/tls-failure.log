@@ -1,0 +1,13 @@
+# De-identified and shortened excerpt. Times, process numbers and connection numbers were removed.
+# Selected lines, not a complete or continuous record. See docs/privacy.md.
+
+# Without the intermediate on the phone.
+Preferences(TelephonyPreferences): Asked for requestCarrierController when provisioning status is not-allowed. Returning generic error alert controller
+Preferences(CoreFoundation): Bundle: <private>, key: <private>, value: , table: TelephonyPreferences, localizationNames: (null), result: To allow Wi-Fi calling on this account, contact %@.
+CommCenter: <context> Sending to Server Address: https://ses.videotron.com
+trustd: cert[0]: MissingIntermediate =(leaf)[force]> 0
+CommCenter(Security): Trust evaluate failure: [leaf MissingIntermediate]
+CommCenter(CFNetwork): Connection <n>: TLS Trust result -9807
+CommCenter(CFNetwork): Task <uuid>.<n> HTTP load failed, 0/0 bytes (error code: -1202 [3:-9807])
+CommCenter: <context> Response Status: '<private>', Result: 0 (<private>), Status: '-1' (<private>), ErrorCode: '-1202' (<private>)
+CommCenter: <context> getEntitlement, Posting result AttemptFailed: STATUS_TEMPORARY_FAILURE

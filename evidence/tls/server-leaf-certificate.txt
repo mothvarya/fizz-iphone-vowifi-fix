@@ -1,0 +1,10 @@
+subject=C=CA, ST=Quebec, L=Montreal, O=Vidéotron ltée, CN=ses.videotron.com
+issuer=C=US, O=DigiCert Inc, CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1
+notBefore=Feb 17 00:00:00 2026 GMT
+notAfter=Mar  2 23:59:59 2027 GMT
+X509v3 Subject Alternative Name: 
+    DNS:ses.videotron.com, DNS:sesmr.videotron.com, DNS:sesqy.videotron.com
+Authority Information Access: 
+    OCSP - URI:http://ocsp.digicert.com
+    CA Issuers - URI:http://cacerts.digicert.com/DigiCertGlobalG2TLSRSASHA2562020CA1-1.crt
+sha256 Fingerprint=55:73:ED:D6:8C:26:EE:FA:C9:BB:BE:3C:64:A5:F8:64:AD:81:8F:DD:1E:8A:21:45:6A:F2:66:3A:62:53:13:A6

@@ -1,0 +1,7 @@
+---
+layout: null
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+{% for page in site.html_pages %}{% assign self = page.url | replace: "/index.html", "/" | absolute_url %}<url><loc>{{ self }}</loc>{% if page.alternate %}{% assign other = page.alternate | absolute_url %}{% if page.lang == "fr-CA" %}{% assign english = other %}{% assign french = self %}{% else %}{% assign english = self %}{% assign french = other %}{% endif %}<xhtml:link rel="alternate" hreflang="en" href="{{ english }}"/><xhtml:link rel="alternate" hreflang="fr-CA" href="{{ french }}"/><xhtml:link rel="alternate" hreflang="x-default" href="{{ english }}"/>{% endif %}</url>
+{% endfor %}</urlset>

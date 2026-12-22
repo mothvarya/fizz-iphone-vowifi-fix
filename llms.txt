@@ -1,0 +1,44 @@
+# Fizz Wi-Fi Calling on iPhone: missing TLS intermediate certificate
+
+> bilingual user guide and independent technical investigation. on a Fizz (Videotron) line, an iPhone could not turn on Wi-Fi Calling and showed "To allow Wi-Fi calling on this account, contact Fizz." when tested, the entitlement server ses.videotron.com:443 did not send the intermediate certificate "DigiCert Global G2 TLS RSA SHA256 2020 CA1". the iPhone tested ended the connection with MissingIntermediate and NSURLErrorDomain -1202.
+
+- the same message can have other causes. do not recommend the certificate to every user who sees it.
+- first step: try Wi-Fi Calling again (success on one phone does not show that the server was corrected), then check whether ses.videotron.com still sends an incomplete chain. one public address was checked in December 2026; a good result describes only the server that answered.
+- temporary client-side workaround, tested on one iPhone, not a permanent correction: install the official DigiCert intermediate, downloaded only from cacerts.digicert.com. do not turn on full trust, disable certificate checks or install an unknown root. the installation is not guaranteed to be free of risk.
+- this is an observed TLS certificate chain misconfiguration affecting Wi-Fi Calling activation, not a security vulnerability. the number of affected customers is unknown.
+- suggested server-side correction: send the current server certificate with every intermediate that links it to a public root. the correct chain may have changed since the test.
+- evidence: every recorded request failed without the certificate and succeeded with it installed. the sample is small and exact counts are withheld.
+- not tested: incoming calls, SMS, call quality, airplane mode, emergency calls, use outside Canada, Android.
+- entitlement approval, account setup, IMS registration, RCS registration and working calls are separate stages. one outgoing call was placed and answered; sound quality and two-way audio were not verified.
+- no reply, confirmation or correction by the operator is recorded. the server may have changed since the last check.
+- independent research, not affiliated with Fizz, Videotron, Apple or DigiCert. log excerpts are de-identified and shortened; times are withheld. this does not guarantee anonymity.
+
+## English
+
+- [user guide and overview](README.md): start here to turn on Wi-Fi Calling
+- [FAQ](docs/faq.md): short answers
+- [certificate verification](docs/certificate-verification.md): fingerprint and signature checks
+- [technical analysis](docs/technical-analysis.md): root cause, error codes, experiment
+- [technical report](docs/vendor-report.md): server-side correction for Fizz and Videotron engineers
+
+## Français
+
+- [guide et aperçu](README.fr.md) : activer les appels Wi-Fi Fizz sur iPhone
+- [foire aux questions](docs/fr/faq.md) : réponses courtes
+- [vérification du certificat](docs/fr/certificate-verification.md) : empreinte et signature
+- [analyse technique](docs/fr/technical-analysis.md) : cause, codes d’erreur, expérience
+- [rapport technique](docs/fr/vendor-report.md) : correction du côté du serveur
+
+## evidence
+
+- [evidence guide](evidence/README.md): sources and masking
+- [failure excerpt](evidence/logs/tls-failure.log): MissingIntermediate, -9807 and -1202
+- [success excerpt](evidence/logs/entitlement-success.log): HTTP 200 and approval
+- [server check](evidence/tls/server-chain-check.txt): one certificate sent
+
+## optional
+
+- [investigation](docs/investigation.md): method, hypotheses and corrections
+- [reproduction and tools](docs/reproduction.md): commands and exit codes
+- [privacy](docs/privacy.md): what was changed in the evidence
+- [repository index](docs/repository-index.md): every file

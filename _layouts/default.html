@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="{{ page.lang | default: site.lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title | default: site.title | escape }}</title>
+<meta name="description" content="{{ page.description | default: site.description | escape }}">
+<link rel="canonical" href="{{ page.url | replace: '/index.html', '/' | absolute_url }}">
+{%- assign self = page.url | replace: '/index.html', '/' | absolute_url -%}
+{%- if page.alternate -%}
+{%- assign other = page.alternate | absolute_url %}
+{%- if page.lang == 'fr-CA' %}{% assign english = other %}{% assign french = self %}{% else %}{% assign english = self %}{% assign french = other %}{% endif %}
+<link rel="alternate" hreflang="en" href="{{ english }}">
+<link rel="alternate" hreflang="fr-CA" href="{{ french }}">
+<link rel="alternate" hreflang="x-default" href="{{ english }}">
+{%- endif %}
+<meta property="og:locale" content="{% if page.lang == 'fr-CA' %}fr_CA{% else %}en_CA{% endif %}">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="{{ site.title | escape }}">
+<meta property="og:title" content="{{ page.title | default: site.title | escape }}">
+<meta property="og:description" content="{{ page.description | default: site.description | escape }}">
+<meta property="og:url" content="{{ page.url | replace: '/index.html', '/' | absolute_url }}">
+<meta property="og:image" content="{% if page.lang == 'fr-CA' %}{{ '/assets/fr/social-preview.png' | absolute_url }}{% else %}{{ '/assets/en/social-preview.png' | absolute_url }}{% endif %}">
+<meta property="og:image:alt" content="{% if page.lang == 'fr-CA' %}appels Wi-Fi chez Fizz : un certificat TLS intermédiaire manquant{% else %}Wi-Fi Calling on Fizz: a missing TLS intermediate certificate{% endif %}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+</head>
+<body>
+<main>
+{%- if page.lang == 'fr-CA' -%}
+{%- assign words = 'remarque,important,avertissement,attention' | split: ',' -%}
+{%- else -%}
+{%- assign words = 'note,important,warning,caution' | split: ',' -%}
+{%- endif -%}
+{%- assign marks = '[!NOTE],[!IMPORTANT],[!WARNING],[!CAUTION]' | split: ',' -%}
+{%- assign body = content -%}
+{%- for mark in marks -%}
+  {%- assign label = words[forloop.index0] | prepend: '<strong class="label">' | append: '</strong><br>' -%}
+  {%- assign body = body | replace: mark, label -%}
+{%- endfor -%}
+{%- for item in site.anchors -%}
+  {%- assign from = item.github | prepend: '#' | append: '"' -%}
+  {%- assign to = item.site | prepend: '#' | append: '"' -%}
+  {%- assign body = body | replace: from, to -%}
+{%- endfor -%}
+{%- comment -%} These files are not part of the site, so link to their source. {%- endcomment -%}
+{%- assign source = site.repository | prepend: 'href="https://github.com/' | append: '/blob/main/' -%}
+{%- for name in site.source_only -%}
+  {%- assign local = name | prepend: 'href="../' -%}
+  {%- assign deeper = name | prepend: 'href="../../' -%}
+  {%- assign remote = name | prepend: source -%}
+  {%- assign body = body | replace: deeper, remote | replace: local, remote -%}
+{%- endfor -%}
+{{ body }}
+</main>
+</body>
+</html>

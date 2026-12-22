@@ -1,0 +1,15 @@
+# tools/check-tls-chain.sh
+Checked: December 2026
+Server: ses.videotron.com:443
+Sent 1: C=CA, ST=Quebec, L=Montreal, O=Vidéotron ltée, CN=ses.videotron.com
+        issued by: C=US, O=DigiCert Inc, CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1
+Certificates sent: 1
+Verification error: 20 at 0 depth lookup: unable to get local issuer certificate
+Result: issuer certificate missing (incomplete chain or untrusted issuer)
+exit status 1
+
+# tools/verify-intermediate.sh
+OK   fingerprint matches
+OK   intermediate chains to a root in the system trust store
+OK   leaf from ses.videotron.com verifies with this intermediate
+exit status 0

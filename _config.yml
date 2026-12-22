@@ -1,0 +1,170 @@
+# Source for an optional GitHub Pages site. The site is not published.
+# To publish: make the repository public, then Settings > Pages > Deploy from a branch > main, / (root).
+# Crawlers read robots.txt only at the root of a domain, so on github.io submit sitemap.xml to search engines directly.
+title: Wi-Fi Calling on Fizz
+description: independent user guide and technical investigation of a Fizz Wi-Fi Calling activation failure on iPhone involving an incomplete TLS certificate chain.
+url: https://mothvarya.github.io
+baseurl: /fizz-iphone-vowifi-fix
+repository: mothvarya/fizz-iphone-vowifi-fix
+lang: en
+markdown: CommonMarkGhPages
+commonmark:
+  options: [UNSAFE, FOOTNOTES]
+  extensions: [strikethrough, autolink, table]
+plugins:
+  - jekyll-optional-front-matter
+  - jekyll-readme-index
+  - jekyll-relative-links
+relative_links:
+  enabled: true
+  collections: false
+readme_index:
+  remove_originals: true
+  with_frontmatter: true
+# Files that Jekyll does not copy. The layout links to them on GitHub.
+source_only: [.gitignore, _config.yml, _layouts/default.html]
+# Heading anchors that the site generator writes differently from GitHub.
+anchors:
+  - {github: "activer-les-appels-wi-fi-et-v%C3%A9rifier", site: "activer-les-appels-wi-fi-et-vrifier"}
+  - {github: "analyse-de-la-cha%C3%AEne-de-certificats-tls", site: "analyse-de-la-chane-de-certificats-tls"}
+  - {github: "ce-que-montre-chaque-%C3%A9tape", site: "ce-que-montre-chaque-tape"}
+  - {github: "correction-recommand%C3%A9e-du-c%C3%B4t%C3%A9-du-serveur", site: "correction-recommande-du-ct-du-serveur"}
+  - {github: "exp%C3%A9rience-contr%C3%B4l%C3%A9e", site: "exprience-contrle"}
+  - {github: "index-complet-du-d%C3%A9p%C3%B4t", site: "index-complet-du-dpt"}
+  - {github: "le-certificat-est-il-s%C3%BBr", site: "le-certificat-est-il-sr"}
+  - {github: "le-probl%C3%A8me-est-il-d%C3%A9j%C3%A0-corrig%C3%A9", site: "le-problme-est-il-dj-corrig"}
+  - {github: "lexp%C3%A9rience", site: "lexprience"}
+  - {github: "m%C3%A9thode-denqu%C3%AAte", site: "mthode-denqute"}
+  - {github: "partie-ii--enqu%C3%AAte-technique", site: "partie-ii--enqute-technique"}
+  - {github: "si-cela-na-pas-fonctionn%C3%A9", site: "si-cela-na-pas-fonctionn"}
+  - {github: "v%C3%A9rification-du-serveur", site: "vrification-du-serveur"}
+  - {github: "v%C3%A9rification-dun-appel", site: "vrification-dun-appel"}
+  - {github: "why-ios-says-contact-fizz", site: "why-ios-says-quotcontact-fizzquot"}
+  - {github: "%C3%A9tat-de-la-divulgation", site: "tat-de-la-divulgation"}
+defaults:
+  - scope: {path: ""}
+    values: {layout: default, lang: en}
+  - scope: {path: README.md}
+    values:
+      title: "Fizz Wi-Fi Calling not working on iPhone: guide and investigation"
+      description: "what to do when your iPhone says \"To allow Wi-Fi calling on this account, contact Fizz\", with a user guide and technical evidence."
+      lang: en
+      alternate: /README.fr.html
+  - scope: {path: README.fr.md}
+    values:
+      title: "appels Wi-Fi Fizz sur iPhone : guide et enquête technique"
+      description: "impossible d’activer les appels Wi-Fi avec Fizz? guide simple pour iPhone, solution temporaire testée et preuves techniques."
+      lang: fr-CA
+      alternate: /
+  - scope: {path: docs/faq.md}
+    values:
+      title: "FAQ: Fizz Wi-Fi Calling activation failed on iPhone"
+      description: "short answers about the contact Fizz message, eSIM, VPN, error -1202 and the DigiCert certificate."
+      lang: en
+      alternate: /docs/fr/faq.html
+  - scope: {path: docs/fr/faq.md}
+    values:
+      title: "FAQ : problème d’activation des appels Wi-Fi Fizz"
+      description: "réponses courtes sur le message « contact Fizz », la carte eSIM, l’erreur -1202 et le certificat DigiCert."
+      lang: fr-CA
+      alternate: /docs/faq.html
+  - scope: {path: docs/certificate-verification.md}
+    values:
+      title: "verify DigiCert Global G2 TLS RSA SHA256 2020 CA1"
+      description: "fingerprint, serial number and signature checks for the DigiCert intermediate certificate used in the Fizz workaround."
+      lang: en
+      alternate: /docs/fr/certificate-verification.html
+  - scope: {path: docs/fr/certificate-verification.md}
+    values:
+      title: "vérifier le certificat intermédiaire DigiCert"
+      description: "empreinte, numéro de série et signature du certificat DigiCert utilisé dans la solution temporaire pour Fizz."
+      lang: fr-CA
+      alternate: /docs/certificate-verification.html
+  - scope: {path: docs/technical-analysis.md}
+    values:
+      title: "technical analysis: iOS MissingIntermediate and error -1202"
+      description: "why the iPhone tested did not accept the ses.videotron.com certificate chain, what the codes mean, and the controlled experiment."
+      lang: en
+      alternate: /docs/fr/technical-analysis.html
+  - scope: {path: docs/fr/technical-analysis.md}
+    values:
+      title: "analyse technique : erreur de certificat TLS sur iOS"
+      description: "pourquoi l’iPhone testé n’a pas accepté la chaîne de ses.videotron.com : MissingIntermediate, erreur -1202 et expérience contrôlée."
+      lang: fr-CA
+      alternate: /docs/technical-analysis.html
+  - scope: {path: docs/investigation.md}
+    values:
+      title: "investigation: Fizz VoWiFi not working on iPhone"
+      description: "how the Fizz iPhone Wi-Fi Calling issue was traced to a server certificate, with method, hypotheses and corrections."
+      lang: en
+      alternate: /docs/fr/investigation.html
+  - scope: {path: docs/fr/investigation.md}
+    values:
+      title: "enquête : appels Wi-Fi Fizz impossibles à activer"
+      description: "comment le problème d’activation des appels Wi-Fi a été relié à un certificat de serveur : méthode, hypothèses et corrections."
+      lang: fr-CA
+      alternate: /docs/investigation.html
+  - scope: {path: docs/reproduction.md}
+    values:
+      title: "check the Fizz TLS certificate chain yourself"
+      description: "tools to check the ses.videotron.com certificate chain, filter iPhone logs and probe the ePDG, with exit codes and limits."
+      lang: en
+      alternate: /docs/fr/reproduction.html
+  - scope: {path: docs/fr/reproduction.md}
+    values:
+      title: "vérifier soi-même la chaîne de certificats TLS de Fizz"
+      description: "outils pour vérifier la chaîne de ses.videotron.com, filtrer les journaux d’iPhone et tester la passerelle ePDG."
+      lang: fr-CA
+      alternate: /docs/reproduction.html
+  - scope: {path: docs/vendor-report.md}
+    values:
+      title: "Report: Videotron entitlement server certificate chain"
+      description: "For Fizz and Videotron engineers: reproduction, recommended correction and validation of the incomplete TLS chain."
+      lang: en
+      alternate: /docs/fr/vendor-report.html
+  - scope: {path: docs/fr/vendor-report.md}
+    values:
+      title: "Rapport : chaîne de certificats du serveur de Vidéotron"
+      description: "Pour les équipes de Fizz et de Vidéotron : reproduction, correction recommandée et validation de la chaîne TLS incomplète."
+      lang: fr-CA
+      alternate: /docs/vendor-report.html
+  - scope: {path: docs/privacy.md}
+    values:
+      title: "privacy: how identifying details were reduced"
+      description: "withheld times and identifiers, shortened logs and cropped screenshots: what was changed in the evidence, and the remaining limits."
+      lang: en
+      alternate: /docs/fr/privacy.html
+  - scope: {path: docs/fr/privacy.md}
+    values:
+      title: "vie privée : comment les preuves ont été dépersonnalisées"
+      description: "heures et identifiants omis, journaux abrégés, captures recadrées : ce qui a été modifié dans les preuves et les limites restantes."
+      lang: fr-CA
+      alternate: /docs/privacy.html
+  - scope: {path: docs/repository-index.md}
+    values:
+      title: "repository index: Fizz Wi-Fi Calling investigation"
+      description: "every document, log, screenshot, tool and test in the Fizz Wi-Fi Calling investigation, with its purpose."
+      lang: en
+      alternate: /docs/fr/repository-index.html
+  - scope: {path: docs/fr/repository-index.md}
+    values:
+      title: "index du dépôt : enquête sur les appels Wi-Fi Fizz"
+      description: "tous les documents, journaux, captures, outils et tests de l’enquête sur les appels Wi-Fi Fizz, avec leur utilité."
+      lang: fr-CA
+      alternate: /docs/repository-index.html
+  - scope: {path: evidence/README.md}
+    values:
+      title: "evidence: iPhone logs and TLS checks"
+      description: "redacted iOS logs, TLS output and screenshots behind the Fizz Wi-Fi Calling investigation."
+      lang: en
+      alternate: /evidence/README.fr.html
+  - scope: {path: evidence/README.fr.md}
+    values:
+      title: "preuves : journaux d’iPhone et vérifications TLS"
+      description: "journaux iOS caviardés, résultats TLS et captures d’écran de l’enquête sur les appels Wi-Fi Fizz."
+      lang: fr-CA
+      alternate: /evidence/
+  - scope: {path: SECURITY.md}
+    values:
+      title: "Security and privacy / Sécurité et vie privée"
+      description: "Safe use of certificates and iPhone logs, in English and French, and how to report personal data in this repository."

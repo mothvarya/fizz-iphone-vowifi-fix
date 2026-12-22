@@ -1,0 +1,11 @@
+__pycache__/
+*RAW*
+*.logarchive
+*.tracev3
+*.tar
+capture*.txt
+.DS_Store
+_site/
+.jekyll-cache/
+.jekyll-metadata
+.sass-cache/
